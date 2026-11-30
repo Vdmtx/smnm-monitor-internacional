@@ -1,6 +1,6 @@
 # SMNM · Monitor Internacional
 
-Painel estático do **Seu Mundo Neste Momento**. A amostra editorial revisada em **30/11/2026** reúne oito registros com fontes datadas, confiança, ressalvas e lacunas de verificação. Os dados ficam em `docs/data.js` e a atualização é manual.
+Painel estático do **Seu Mundo Neste Momento**. A amostra editorial revisada em **30/11/2026** reúne 16 registros em dez temas com fontes datadas, confiança, ressalvas e lacunas de verificação. A edição inclui UFOs / UAP, guerras e conflitos, decisões políticas, cinema, games e tecnologia. Os dados ficam em `docs/data.js` e a atualização é manual.
 
 O painel combina filtros de tema, região, data e status. **Revisar depois** marca uma ficha para **Minha lista**. As marcações ficam no navegador e são específicas da URL usada. O painel dispensa dependências e servidor de aplicação.
 

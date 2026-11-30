@@ -251,5 +251,268 @@ export const records = [
     counter: "A cena já aparecia em vídeo publicado em dezembro de 2011, identificado como o tsunami em Ishinomaki.",
     unknown: "A checagem cobre a gravação localizada pela AFP. Outras imagens precisam de verificação própria.",
     sources: [sources.afpJapan, sources.jma]
+  },
+  {
+    id: "uap-oman-pr117",
+    status: "lacuna",
+    date: "2026-11-30",
+    theme: "UFOs / UAP",
+    region: "Oriente Médio",
+    place: "Golfo de Omã",
+    title: "Vídeo do golfo de Omã segue sem identificação pública",
+    summary: "Os EUA divulgaram em 2026 o vídeo de um possível OVNI registrado em 2021. A ficha oficial classifica o relato como não resolvido.",
+    claim: "A identidade do que aparece no vídeo DOW-UAP-PR117 não pôde ser verificada na documentação pública consultada.",
+    confidence: null,
+    confidenceReason: "O material disponível permite confirmar que o registro foi publicado, mas a imagem é insuficiente para estimar o que aparece nela.",
+    support: "A ficha oficial disponibiliza 16 segundos de vídeo de 2021, publicados em agosto de 2026. O registro integra um lote de documentos desclassificados.",
+    counter: "A gravação foi feita com um celular apontado para a tela de um sensor infravermelho. Borrões e cintilação podem ser efeitos dessa cópia, e a descrição oficial não identifica o objeto.",
+    unknown: "A origem do alvo, seu tamanho e sua trajetória com base nos dados originais do sensor.",
+    sources: [
+      {
+        publisher: "DVIDS / AARO",
+        title: "Vídeo e ficha do caso PR117",
+        date: "2026-08-07",
+        url: "https://www.dvidshub.net/video/1017793/dow-uap-pr117-unresolved-uap-report-gulf-oman-2021",
+        note: "Publica a cópia do vídeo e explica as limitações da gravação."
+      },
+      {
+        publisher: "The UAP Reading Room",
+        title: "Índice do caso PR117 e links de origem",
+        date: "2026-08-07",
+        url: "https://uapreadingroom.com/file/dow-uap-pr117/",
+        note: "Organiza os registros públicos do quinto lote. Sua descrição se baseia no acervo oficial."
+      }
+    ]
+  },
+  {
+    id: "uap-al-taqaddum-baloes",
+    status: "fato",
+    date: "2025-09-08",
+    theme: "UFOs / UAP",
+    region: "Oriente Médio",
+    place: "Al Taqaddum, Iraque",
+    title: "Análise de um OVNI no Iraque apontou um grupo de balões",
+    summary: "O relatório de 2025 avaliou como compatível com balões o objeto filmado em 2017.",
+    claim: "O AARO publicou uma análise que atribui, com alta confiança, as características do objeto em Al Taqaddum a um conjunto de balões.",
+    confidence: 95,
+    confidenceReason: "O relatório oficial sustenta que essa foi a conclusão da equipe. A confiança editorial se refere à atribuição desse resultado ao AARO.",
+    support: "A equipe comparou a aparência e o movimento registrados com os de agrupamentos de balões já identificados.",
+    counter: "O registro foi feito à distância. A avaliação se baseia nas imagens e nas características observáveis do alvo.",
+    unknown: "O modelo exato dos balões e de onde teriam partido.",
+    sources: [
+      {
+        publisher: "AARO",
+        title: "Relatório de resolução de Al Taqaddum",
+        date: "2025-09-08",
+        url: "https://www.aaro.mil/Portals/136/PDFs/case_resolution_reports/AARO_Al_Taqaddam_Case_Resolution_Final.pdf",
+        note: "Documento datado de 8 de setembro com as observações e a avaliação do caso."
+      },
+      {
+        publisher: "DVIDS / AARO",
+        title: "Vídeo público de Al Taqaddum",
+        date: "2025-04-29",
+        url: "https://www.dvidshub.net/video/960331/al-taqaddum-object",
+        note: "Apresenta o vídeo e a avaliação de que a imagem é compatível com balões."
+      }
+    ]
+  },
+  {
+    id: "gaza-abrigos-novembro",
+    status: "fato",
+    date: "2026-11-26",
+    theme: "Guerras e conflitos",
+    region: "Oriente Médio",
+    place: "Faixa de Gaza",
+    title: "ONU registrou ajuda de abrigo a 10.780 domicílios em Gaza",
+    summary: "O balanço humanitário de 17 a 23 de novembro descreve a distribuição de itens de abrigo e os riscos persistentes com as chuvas.",
+    claim: "OCHA informou que organizações parceiras atenderam 10.780 domicílios com itens de abrigo ou uso doméstico no período de 17 a 23 de novembro.",
+    confidence: 95,
+    confidenceReason: "O número e o período constam no boletim da coordenação humanitária. O relatório do UNICEF contextualiza as necessidades de inverno.",
+    support: "O balanço registra distribuição de tendas, materiais de proteção e itens domésticos, além de intervenções para reduzir alagamentos.",
+    counter: "O total inclui diferentes tipos de assistência. O UNICEF aponta que ainda havia obstáculos para a entrada de insumos e para reparos contra alagamentos.",
+    unknown: "Quantos domicílios continuaram sem abrigo adequado depois do período coberto.",
+    sources: [
+      {
+        publisher: "ONU / OCHA",
+        title: "Boletim humanitário de 26 de novembro",
+        date: "2026-11-26",
+        url: "https://www.ochaopt.org/content/humanitarian-situation-report-26-november-2026",
+        note: "A seção de abrigos informa o total de domicílios atendidos no período."
+      },
+      {
+        publisher: "UNICEF",
+        title: "Situação humanitária e preparação para o inverno",
+        date: "2026-11-27",
+        url: "https://www.unicef.org/media/186586/file/State-of-Palestine-Humanitarian-Situation-Update-%28Gaza-Strip-and-West-Bank-Winterization%29-27-November-2026.pdf.pdf",
+        note: "Descreve riscos de alagamento e obstáculos para ampliar a assistência."
+      }
+    ]
+  },
+  {
+    id: "ucrania-vitimas-civis-outubro",
+    status: "fato",
+    date: "2026-11-16",
+    theme: "Guerras e conflitos",
+    region: "Europa",
+    place: "Ucrânia",
+    title: "ONU verificou pelo menos 372 mortes de civis na Ucrânia em outubro",
+    summary: "A missão de monitoramento registrou também 1.981 civis feridos no mês.",
+    claim: "O balanço da missão de Direitos Humanos da ONU contabilizou pelo menos 372 civis mortos e 1.981 feridos em outubro de 2026.",
+    confidence: 95,
+    confidenceReason: "O número reproduz o balanço da missão e o comunicado que o resume. A estimativa se refere à contagem verificável na data da publicação.",
+    support: "A missão publicou as duas contagens mensais em 16 de novembro e reiterou os números no dia seguinte.",
+    counter: "A missão informa que a falta de acesso e de fontes independentes impediu a verificação de muitas alegações em áreas ocupadas e na Rússia.",
+    unknown: "O total de vítimas além dos casos que a missão conseguiu verificar.",
+    sources: [
+      {
+        publisher: "ONU Direitos Humanos",
+        title: "Proteção de civis no conflito armado, outubro de 2026",
+        date: "2026-11-16",
+        url: "https://ukraine.ohchr.org/en/Protection-of-Civilians-in-Armed-Conflict-October-2026",
+        note: "Balanço mensal com os totais e as limitações de acesso."
+      },
+      {
+        publisher: "ONU Direitos Humanos",
+        title: "Comunicado sobre a evolução das vítimas civis",
+        date: "2026-11-17",
+        url: "https://ukraine.ohchr.org/en/In-Ukraine-Civilians-Die-at-Alarming-Rates-Amid-Intensifying-Attacks-UN-Human-Rights-Officials-Say",
+        note: "Reitera os números de outubro e distingue os acontecimentos posteriores."
+      }
+    ]
+  },
+  {
+    id: "cop31-acordos-antalia",
+    status: "fato",
+    date: "2026-11-23",
+    theme: "Decisões políticas",
+    region: "Global",
+    place: "Antália, Turquia",
+    title: "COP31 aprovou decisões específicas e terminou sem acordo sobre o texto geral",
+    summary: "Os países decidiram manter o programa de transição justa por mais três anos e avançaram em medidas de adaptação.",
+    claim: "A COP31 adotou decisões em áreas como transição justa e adaptação. Os países não chegaram a um consenso sobre o texto geral proposto pela presidência.",
+    confidence: 95,
+    confidenceReason: "O comunicado da convenção e o balanço da biblioteca do Parlamento britânico concordam sobre as decisões adotadas e a falta de consenso no texto geral.",
+    support: "A ONU registrou a extensão do programa de trabalho de transição justa e a criação de um grupo para aprimorar indicadores de adaptação.",
+    counter: "A falta de consenso deixou temas pendentes. O balanço parlamentar destaca o tratamento dos combustíveis fósseis e o financiamento da adaptação.",
+    unknown: "Os compromissos que poderão ser aprovados na próxima COP e como as medidas adotadas serão implementadas.",
+    sources: [
+      {
+        publisher: "UNFCCC",
+        title: "Comunicado oficial sobre o resultado da COP31",
+        date: "2026-11-23",
+        url: "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but",
+        note: "Descreve as decisões alcançadas e a falta de consenso para o texto geral."
+      },
+      {
+        publisher: "House of Commons Library",
+        title: "Balanço da COP31 e temas ainda em negociação",
+        date: "2026-11-27",
+        url: "https://commonslibrary.parliament.uk/research-briefings/cbp-12303/",
+        note: "Resume o que foi aprovado e quais questões ficaram em aberto."
+      }
+    ]
+  },
+  {
+    id: "cinema-jogos-vorazes-thanksgiving",
+    status: "fato",
+    date: "2026-11-29",
+    theme: "Cinema",
+    region: "América do Norte",
+    place: "Bilheteria norte-americana",
+    title: "Novo Jogos Vorazes liderou a bilheteria norte-americana no feriado",
+    summary: "Sunrise on the Reaping ficou à frente de Focker In-Law e Hexed nas tabelas consultadas.",
+    claim: "The Hunger Games: Sunrise on the Reaping manteve o primeiro lugar na bilheteria doméstica norte-americana no fim de semana de Ação de Graças.",
+    confidence: 95,
+    confidenceReason: "A Associated Press e o Box Office Mojo colocam o filme na liderança, apesar das diferenças de recorte e valores entre os levantamentos.",
+    support: "O ranking publicado pela AP no domingo e a tabela do feriado no Box Office Mojo mostram a mesma ordem nas três primeiras posições.",
+    counter: "O ranking cobre a bilheteria doméstica. As fontes usam períodos e estimativas diferentes para o faturamento.",
+    unknown: "Quanto o filme fechará de bilheteria ao fim da exibição no circuito.",
+    sources: [
+      {
+        publisher: "Associated Press",
+        title: "Ranking de bilheteria no fim de semana",
+        date: "2026-11-29",
+        url: "https://apnews.com/article/thanksgiving-box-office-hexed-hunger-games-884ada326cf852bac6c47380a5febd1a",
+        note: "Registra a liderança no segundo fim de semana de exibição."
+      },
+      {
+        publisher: "Box Office Mojo",
+        title: "Tabela do feriado de 26 a 29 de novembro",
+        date: "2026-11-29",
+        url: "https://www.boxofficemojo.com/holiday/us_thanksgiving_4/2026/",
+        note: "Confirma as três primeiras posições no recorte de quatro dias."
+      }
+    ]
+  },
+  {
+    id: "games-gta-vi-lancamento",
+    status: "fato",
+    date: "2026-11-19",
+    theme: "Games",
+    region: "Global",
+    place: "Lançamento mundial",
+    title: "GTA VI estreou no PS5 e Xbox Series X|S",
+    summary: "A Rockstar anunciou o lançamento mundial em 19 de novembro. O PS4 ficou fora da lista de consoles do lançamento.",
+    claim: "A Rockstar confirmou a disponibilidade mundial de Grand Theft Auto VI para PlayStation 5 e Xbox Series X|S em 19 de novembro de 2026.",
+    confidence: 95,
+    confidenceReason: "A página de lançamento da Rockstar coincide com as informações divulgadas por PlayStation e Xbox.",
+    support: "A editora anunciou a estreia e os canais brasileiros das duas plataformas divulgaram a mesma data.",
+    counter: "A Xbox anunciou acesso por nuvem em aparelhos adicionais. Disponibilidade por streaming é diferente de uma versão nativa para esses aparelhos.",
+    unknown: "Uma data oficial para PC nas fontes consultadas.",
+    sources: [
+      {
+        publisher: "Rockstar Games",
+        title: "Página oficial do lançamento de GTA VI",
+        date: "2026-11-19",
+        url: "https://www.rockstargames.com/VI/out-now",
+        note: "Confirma a disponibilidade mundial e as plataformas anunciadas."
+      },
+      {
+        publisher: "PlayStation Brasil",
+        title: "Anúncio da estreia para PS5",
+        date: "2026-11-18",
+        url: "https://blog.br.playstation.com/2026/11/18/grand-theft-auto-vi-chega-amanha-dia-19-de-novembro",
+        note: "Informa a data e a versão da PlayStation Store."
+      },
+      {
+        publisher: "Xbox Wire Brasil",
+        title: "Disponibilidade via Xbox Cloud Gaming",
+        date: "2026-11-10",
+        url: "https://news.xbox.com/pt-br/2026/11/10/grand-theft-auto-vi-chega-ao-xbox-one-e-xbox-series-xs-por-meio-do-xbox-cloud-gaming/",
+        note: "Esclarece em quais aparelhos o acesso anunciado depende da nuvem."
+      }
+    ]
+  },
+  {
+    id: "tecnologia-ariane-amazon-leo",
+    status: "fato",
+    date: "2026-11-24",
+    theme: "Tecnologia",
+    region: "América do Sul",
+    place: "Kourou, Guiana Francesa",
+    title: "Ariane 6 levou 36 satélites da Amazon Leo à órbita",
+    summary: "A missão de 24 de novembro saiu da Guiana Francesa e colocou os satélites de comunicação em órbita baixa.",
+    claim: "A Arianespace confirmou o lançamento e a separação dos 36 satélites da missão VA271 para a constelação de conectividade Amazon Leo.",
+    confidence: 95,
+    confidenceReason: "O operador do lançamento e a Agência Espacial Europeia registram a mesma data, missão e quantidade de satélites.",
+    support: "A Arianespace publicou o resultado da missão em 24 de novembro. A ESA registrou a operação na ficha do Ariane 6.",
+    counter: "A missão informa a entrega orbital. A disponibilidade comercial da rede depende de etapas posteriores.",
+    unknown: "Quando essa capacidade adicional estará disponível ao público em cada país.",
+    sources: [
+      {
+        publisher: "Arianespace",
+        title: "Comunicado de conclusão da missão VA271",
+        date: "2026-11-24",
+        url: "https://newsroom.arianespace.com/arianespace-successfully-launches-another-36-amazon-leo-satellites-on-ariane-6s-10th-flight/",
+        note: "Registra o lançamento e a separação da carga."
+      },
+      {
+        publisher: "ESA",
+        title: "Ficha do Ariane 6 e histórico de lançamentos",
+        date: "2026-11-24",
+        url: "https://www.esa.int/missions/about-us/directorates/space-transportation/ariane/ariane-6",
+        note: "A entrada de 24 de novembro confirma a missão VA271 e a quantidade de satélites."
+      }
+    ]
   }
 ];
