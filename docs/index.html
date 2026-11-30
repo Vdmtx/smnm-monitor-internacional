@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#121c30">
+  <meta name="description" content="Painel privado do Seu Mundo Neste Momento para acompanhar e verificar assuntos internacionais.">
+  <title>Monitor internacional | SMNM</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#registros">Pular para os registros</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i></span>
+        <span><strong>SMNM</strong><span class="brand-name">Seu Mundo Neste Momento</span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <div class="edition"><time datetime="2026-11-30">30 nov 2026</time><span aria-hidden="true">·</span> Atualização manual</div>
+        <h1 id="title">Monitor internacional</h1>
+        <p>Acompanhe os acontecimentos e veja o que as fontes permitem concluir.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="globe"><i></i><i></i><i></i><i></i><i></i><i></i><b></b><b></b><b></b></div>
+      </div>
+    </section>
+
+    <section id="registros" aria-labelledby="records-heading">
+      <div class="section-heading">
+        <h2 id="records-heading">Registros monitorados</h2>
+        <button class="text-button" id="all-status" type="button" aria-pressed="true">Todos os status</button>
+      </div>
+
+      <div class="status-grid" role="group" aria-label="Filtrar por status" id="status-filters"></div>
+
+      <form class="filters" role="search" aria-label="Buscar e filtrar registros" id="filters">
+        <div class="field search-field">
+          <label for="query">Buscar</label>
+          <input id="query" name="query" type="search" placeholder="Assunto, local ou fonte" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="theme">Tema</label>
+          <select id="theme" name="theme"><option value="">Todos os temas</option></select>
+        </div>
+        <div class="field">
+          <label for="region">Região</label>
+          <select id="region" name="region"><option value="">Todas as regiões</option></select>
+        </div>
+        <div class="field">
+          <label for="from">Data inicial</label>
+          <input id="from" name="from" type="date">
+        </div>
+        <div class="field">
+          <label for="to">Data final</label>
+          <input id="to" name="to" type="date" aria-describedby="date-error">
+        </div>
+        <button class="reset-button" id="reset-filters" type="reset">Limpar filtros</button>
+        <p class="date-error" id="date-error" hidden>A data final deve ser igual ou posterior à data inicial.</p>
+      </form>
+
+      <noscript><p class="notice">Ative o JavaScript para abrir as fichas e usar os filtros.</p></noscript>
+      <div class="workspace">
+        <section class="feed" aria-labelledby="feed-heading">
+          <header class="feed-header">
+            <h3 id="feed-heading">Boletim de verificação</h3>
+            <div class="feed-controls">
+              <span id="result-count" role="status" aria-live="polite"></span>
+              <label class="review-toggle" for="review-only">
+                <input id="review-only" type="checkbox"> Minha lista <span id="review-count"></span>
+              </label>
+            </div>
+          </header>
+          <p class="storage-note" id="storage-note" role="status" hidden>As marcações serão mantidas só enquanto esta página estiver aberta.</p>
+          <ul class="records" id="records"></ul>
+          <div class="empty" id="empty" hidden>
+            <h4>Nenhum registro encontrado</h4>
+            <p id="empty-message">Ajuste os filtros para ampliar os resultados.</p>
+            <button class="text-button" type="button" id="empty-reset">Limpar filtros</button>
+          </div>
+        </section>
+        <aside class="detail" id="detail" aria-label="Ficha do registro" hidden></aside>
+      </div>
+    </section>
+
+    <details class="method" id="method">
+      <summary>Como ler as classificações e a confiança</summary>
+      <div class="method-body">
+        <dl>
+          <div><dt>Fato confirmado</dt><dd>Observação ou informação sustentada por fonte identificada, dentro da data e do alcance descritos.</dd></div>
+          <div><dt>Hipótese</dt><dd>Projeção ou explicação sustentada por indícios, ainda sujeita a revisão.</dd></div>
+          <div><dt>Boato</dt><dd>Alegação realmente divulgada que entra no painel com o resultado da checagem explícito.</dd></div>
+          <div><dt>Lacuna</dt><dd>Pergunta para a qual as fontes consultadas ainda não sustentam uma conclusão.</dd></div>
+        </dl>
+        <p>A confiança editorial é uma estimativa em faixas de 5 pontos. Ela considera a qualidade e a atualização das fontes, o quanto elas sustentam a conclusão e a existência de confirmação independente. Em um boato refutado, o percentual se refere à checagem. Lacunas recebem “não estimável”. Probabilidades publicadas por uma fonte aparecem com atribuição no texto da ficha.</p>
+        <p>As datas dos filtros se referem à publicação de referência ou, em uma lacuna, à data da última busca. Cada ficha informa o recorte das evidências.</p>
+        <p>Use “Revisar depois” para guardar uma ficha em “Minha lista”. As marcações ficam neste navegador.</p>
+      </div>
+    </details>
+    <footer class="footer"><span>Seu Mundo Neste Momento</span><span>Amostra editorial de monitoramento</span></footer>
+  </main>
+
+  <dialog id="record-dialog" aria-labelledby="dialog-title">
+    <form method="dialog" class="dialog-bar">
+      <span>Ficha do registro</span><button type="submit" aria-label="Fechar ficha" autofocus>Fechar <span aria-hidden="true">×</span></button>
+    </form>
+    <div id="dialog-content"></div>
+  </dialog>
+
+  <template id="record-template">
+    <li>
+      <button class="record" type="button" aria-pressed="false">
+        <span class="record-top"><span class="badge"></span><time></time></span>
+        <strong class="record-title"></strong>
+        <span class="record-summary"></span>
+        <span class="record-bottom"><span class="record-context"></span><span class="review-mark" hidden>Na lista</span><span class="record-arrow" aria-hidden="true">→</span></span>
+      </button>
+    </li>
+  </template>
+
+  <template id="detail-template">
+    <div class="detail-content">
+      <div class="detail-eyebrow"><span class="badge"></span><time></time></div>
+      <h3 class="detail-title"></h3>
+      <div class="detail-meta">
+        <p class="detail-context"></p>
+        <button class="review-action" type="button" aria-pressed="false">Revisar depois</button>
+      </div>
+      <p class="claim"></p>
+      <div class="confidence">
+        <div class="confidence-head"><span>Confiança editorial</span><strong class="confidence-value"></strong></div>
+        <meter min="0" max="100" aria-label="Confiança editorial"></meter>
+        <p class="confidence-reason"></p>
+      </div>
+      <section class="evidence">
+        <h4>O que sustenta a avaliação</h4>
+        <p class="support"></p>
+      </section>
+      <section class="evidence">
+        <h4>Evidência contrária ou ressalvas</h4>
+        <p class="counter"></p>
+      </section>
+      <section class="evidence">
+        <h4>O que falta verificar</h4>
+        <p class="unknown"></p>
+      </section>
+      <section class="evidence sources">
+        <h4>Fontes consultadas</h4>
+        <ol></ol>
+      </section>
+    </div>
+  </template>
+</body>
+</html>
